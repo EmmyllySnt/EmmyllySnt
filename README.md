@@ -34,6 +34,6 @@ Atualmente estou focada em desenvolver minhas habilidades em desenvolvimento web
 
 ## Contato
 
-LinkedIn: www.linkedin.com/in/SEU-LINKEDIN](https://www.linkedin.com/in/emmylly/
+LinkedIn: https://www.linkedin.com/in/emmylly/
 
 GitHub: https://github.com/EmmyllySnt
